@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 漫画工坊 · 创意实验室</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="./">✦ AI 漫画工坊 <span>创意实验室</span></a><span class="badge">模拟 AI 体验版</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">小小想法，大大冒险</p><h1>你的想象，<br>就是故事的开始。</h1><p>创造一个独一无二的主角，再带它去冒险。<br>你是创作者，AI 只是帮手。</p></div><div class="art" aria-hidden="true"><span class="spark">✧</span><div class="bubble">今天，想创造什么？</div><div class="robot"><div class="eyes">● ‿ ●</div><div class="heart">✦</div></div><span class="orbit">✳</span><div class="art-label">IMAGINATION LAB</div></div></section>
+<div class="workspace"><aside><p class="eyebrow">我的创作旅程</p><nav aria-label="创作关卡"><button id="nav-character" class="step"><b>01</b><span>创造人物<small id="status-character">等待你的灵感</small></span></button><button id="nav-story" class="step"><b>02</b><span>创造故事<small id="status-story">先确认你的主角</small></span></button></nav><div class="note"><span>✧ 创作小贴士</span><p>没有标准答案。奇奇怪怪的想法，也可以闪闪发光。</p></div><p id="save-status" role="status"></p><p class="local-note">仅保存在当前浏览器，不会跨设备同步。请勿输入真实姓名、电话、住址或学校班级。</p><button id="export" class="text-button">下载创作备份</button><button id="clear" class="text-button">清除本机草稿</button></aside>
+<section class="editor" aria-labelledby="title"><div class="section-top"><span id="chapter" class="eyebrow"></span><button id="read-guide" class="quiet">♫ 听听怎么做</button></div><h2 id="title"></h2><p id="guide" class="muted"></p><ol class="progress" aria-label="本关步骤"><li id="phase-raw">1 自由表达</li><li id="phase-edit">2 整理与修改</li><li id="phase-confirm">3 我来确认</li></ol>
+<div id="character-context" class="context" hidden></div>
+<label for="raw" id="raw-label"></label><textarea id="raw" maxlength="2000" rows="5" aria-describedby="voice-help privacy"></textarea><div class="input-footer"><button id="voice" class="text-button">♩ 想用语音说？</button><span id="count">0 / 2000</span></div><p id="voice-help" class="hint" hidden>在手机上点输入框，再点系统键盘上的麦克风说话。是否支持取决于设备和输入法；没有麦克风时可以打字。网页不请求麦克风权限、不录音，语音由系统或输入法处理。</p><p id="privacy" class="hint">只写虚构人物和故事，不要写自己的个人信息。</p>
+<button id="generate" class="primary">✦ 帮我整理（模拟 AI）</button><p class="hint">本地固定规则演示，不是真实 AI；不会调用豆包或上传内容。</p>
+<div id="result" hidden><div class="result-heading"><h3>整理好了，你来做主</h3><span class="badge">模拟 AI · 可编辑</span></div><p class="hint">原始想法保留在上方。检查下面的描述，想怎么改都可以。</p><label for="draft">我的创作稿</label><textarea id="draft" rows="10" maxlength="6000"></textarea><div class="actions"><button id="read-draft" class="quiet">♫ 朗读创作稿</button><button id="stop" class="text-button">停止朗读</button><button id="confirm" class="primary">就用这个人物</button></div></div>
+<p id="message" role="status" class="message"></p><div id="complete" class="success" hidden></div><button id="next" class="primary" hidden>去创造故事</button>
+</section></div>
+<footer>每一个好故事，都从你的一个小想法开始。<span>双关 MVP · 无账号 · 无支付 · 暂不生成图片</span></footer>
+</main><script src="app.js"></script></body></html>
